@@ -7,7 +7,7 @@ development builds. Works from Omarchy 3.3 (colors and wallpapers); newer featur
 
 Install: `omarchy theme install https://github.com/haripako/omarchy-tinta-theme.git`
 
-Sounds: CC0 (see LICENSES.md). Art: © haripako.
+Licences: configuration MIT, artwork CC BY 4.0 (credit haripako), startup sound CC0. See LICENSES.md.
 
 Phone wallpapers in `movil/`. Trailer: `trailer.mp4` (music generated with ACE-Step 1.5).
 
